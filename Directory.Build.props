@@ -1,0 +1,5 @@
+<Project><PropertyGroup>
+<!-- Git SHA-256 repositories are not yet supported by this SDK's GitHub SourceLink task. -->
+<EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+<EnableSourceLink>false</EnableSourceLink>
+</PropertyGroup></Project>

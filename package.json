@@ -1,0 +1,32 @@
+{
+  "name": "drilling3d",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vue-tsc --noEmit && vite build",
+    "build:pages": "vue-tsc --noEmit && vite build --mode pages --base ./ --outDir dist-pages",
+    "check:pages": "node tests/pages.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "data": "node tools/prepare.mjs",
+    "start": "dotnet run --project server --no-launch-profile",
+    "desktop": "dotnet run --project desktop",
+    "check:ui": "node tests/ui.mjs"
+  },
+  "dependencies": {
+    "lucide": "^1.91.0",
+    "three": "^0.187.0",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "fflate": "^0.8.4",
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.3",
+    "vue-tsc": "^3.4.1"
+  }
+}

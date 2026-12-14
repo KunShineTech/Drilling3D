@@ -1,0 +1,19 @@
+{
+  "survey.xlsx": {
+    "url": "https://gdr.openei.org/files/1283/16A(78)-32%20Survey.xlsx",
+    "sha256": "ad03773329769f702f748c96244a9e1cba16cd1d762d4e8b93b8c8fea9d36b8d"
+  },
+  "b.zip": {
+    "url": "https://gdr.openei.org/files/1516/16B(78)-32%20Well%20Survey.zip",
+    "sha256": "38c59c9452da709fa971448699eb46fb13f452d2aa8c08fbe88fe73f08ce5302"
+  },
+  "mud.las": {
+    "url": "https://gdr.openei.org/files/1283/16A(78)-32%20Final%20mud%20log.las",
+    "sha256": "3883add7fe1a6ab745b32b059f191ff519b895be2008409bf87fec60ec84acde"
+  },
+  "interval.csv": {
+    "url": "https://gdr.openei.org/files/1283/16A(78)-32_time_data_10s_intervals.csv",
+    "range": "71400000-72599999",
+    "sha256": "ff9fad7374bf3b3fd25c57c9e614b7c66b4afac1d783c31e494ab2b345910622"
+  }
+}
